@@ -1,0 +1,5 @@
+cryptography
+pywebview
+# only needed to build Sign Kit.exe
+pyinstaller
+pillow

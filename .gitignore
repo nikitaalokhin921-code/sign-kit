@@ -1,0 +1,17 @@
+# Third-party tools, downloaded by setup.ps1
+go-ios/
+plumesign/*.exe
+
+# Build output
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Never commit signing material or IPAs
+*.p12
+*.pfx
+*.pem
+*.mobileprovision
+*.ipa
